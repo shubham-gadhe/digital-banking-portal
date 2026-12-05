@@ -18,7 +18,7 @@ package com.banking.transaction.entity;
 //
 //  Author              : Shubham Somanath Gadhe
 //
-//  Date                : 17/09/2026
+//  Date                : 27/09/2026
 //
 //////////////////////////////////////////////////////////////////
 
