@@ -15,7 +15,7 @@ package com.banking.common.exception;
 //
 //  Author              : Shubham Somanath Gadhe
 //
-//  Date                : 1/10/2026
+//  Date                : 01/10/2026
 //
 //////////////////////////////////////////////////////////////////
 
@@ -30,7 +30,7 @@ public class CustomerAccessDeniedException extends RuntimeException
     //
     //  Author              : Shubham Somanath Gadhe
     //
-    //  Date                : 1/10/2026
+    //  Date                : 01/10/2026
     //
     //////////////////////////////////////////////////////////////////
 
