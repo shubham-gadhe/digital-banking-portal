@@ -16,7 +16,7 @@ import com.banking.beneficiary.dto.BeneficiaryResponseDTO;
 //
 //  Author              : Shubham Somanath Gadhe
 //
-//  Date                : 17/09/2026
+//  Date                : 30/09/2026
 //
 //////////////////////////////////////////////////////////////////
 
@@ -31,7 +31,7 @@ public class BeneficiaryNotFoundException extends RuntimeException
     //
     //  Author              : Shubham Somanath Gadhe
     //
-    //  Date                : 17/09/2026
+    //  Date                : 30/09/2026
     //
     //////////////////////////////////////////////////////////////////
 
