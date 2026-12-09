@@ -22,9 +22,9 @@ import io.swagger.v3.oas.annotations.Operation;
 //                        and delegates the authentication operations
 //                        to AuthService.
 //
-//  Author              : Shubham Somanath Gadhe
+//                        Author              : Shubham Somanath Gadhe
 //
-//  Date                : 20/09/2026
+//  Date                : 14/09/2026
 //
 //////////////////////////////////////////////////////////////////
 
@@ -50,7 +50,7 @@ public class AuthController
     //
     //  Author              : Shubham Somanath Gadhe
     //
-    //  Date                : 20/09/2026
+    //  Date                : 14/09/2026
     //
     //////////////////////////////////////////////////////////////////
 
@@ -75,7 +75,7 @@ public class AuthController
     //
     //  Author              : Shubham Somanath Gadhe
     //
-    //  Date                : 20/09/2026
+    //  Date                : 14/09/2026
     //
     //////////////////////////////////////////////////////////////////
 
@@ -106,7 +106,7 @@ public class AuthController
     //
     //  Author              : Shubham Somanath Gadhe
     //
-    //  Date                : 20/09/2026
+    //  Date                : 14/09/2026
     //
     //////////////////////////////////////////////////////////////////
 
